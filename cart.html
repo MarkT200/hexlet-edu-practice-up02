@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина — Coffee.ok</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav">
+            <div class="logo">Coffee.ok</div>
+            <ul class="nav-links">
+                <li><a href="index.html">ГЛАВНАЯ</a></li>
+                <li><a href="catalog.html">КАТАЛОГ</a></li>
+                <li><a href="#">О V60</a></li>
+                <li><a href="#">АКСЕССУАРЫ</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="catalog.html">🔍</a>
+                <a href="cart.html" class="active">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+        <div class="cart-header">
+            <h1>Корзина</h1>
+        </div>
+
+        <div id="cart-items" class="cart-items">
+            <!-- Товары корзины будут здесь -->
+        </div>
+
+        <div class="cart-total" id="cart-total">
+            <!-- Итоговая сумма -->
+        </div>
+
+        <div class="cart-actions">
+            <button onclick="window.history.back()" class="btn-secondary">Продолжить покупки</button>
+            <button onclick="checkout()" class="btn">Оформить заказ</button>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="bJphZjP-8gEQF5isggV8">
+    <mxGraphModel dx="978" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KueKNtKw98mM5znS3BEL-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="60" width="30" x="100" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-6" parent="1" style="whiteSpace=wrap;html=1;" value="Coffee Ok сайт" vertex="1">
+          <mxGeometry height="60" width="120" x="55" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-13" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="120" y="270" as="sourcePoint" />
+            <mxPoint x="120" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-14" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;size=0;position=0.5;" value="где найти хороший кофе ? И качественные компоненты из Японии??" vertex="1">
+          <mxGeometry height="80" width="110" x="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-16" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Каталог" vertex="1">
+          <mxGeometry height="90" width="140" x="260" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-18" parent="KueKNtKw98mM5znS3BEL-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Кофе Бразилия&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-19" parent="KueKNtKw98mM5znS3BEL-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="V60" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-20" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="320" as="sourcePoint" />
+            <mxPoint x="250" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-21" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Coffee Shop System        |&lt;br&gt;                 |                                  |&lt;br&gt;                 |  (Просматривать каталог)         |&lt;br&gt;                 |  (Фильтровать товары)            |&lt;br&gt;                 |  (Искать товары)                 |&lt;br&gt;                 |  (Просматривать товар)           |&lt;br&gt;                 |  (Добавлять в корзину)           |&lt;br&gt;                 |  (Управлять корзиной)            |&lt;br&gt;                 |  (Информация о V60)              |&lt;br&gt;                 |  (Читать рецепты)                |&lt;br&gt;                 |  (Установить PWA)&amp;nbsp;" vertex="1">
+          <mxGeometry height="170" width="170" x="330" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-23" parent="1" style="shape=callout;whiteSpace=wrap;html=1;perimeter=calloutPerimeter;" value="ОГО КАКОЙ ЗДЕСЬ АССОРТИМЕНТ!" vertex="1">
+          <mxGeometry height="80" width="120" x="600" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-24" edge="1" parent="1" style="curved=1;endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="230" y="200" />
+              <mxPoint x="180" y="150" />
+            </Array>
+            <mxPoint x="190" y="120" as="sourcePoint" />
+            <mxPoint x="250" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-25" edge="1" parent="1" source="KueKNtKw98mM5znS3BEL-14" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=0.909;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="130" />
+              <mxPoint x="300" y="110" />
+              <mxPoint x="260" y="80" />
+            </Array>
+            <mxPoint x="260" y="130" as="sourcePoint" />
+            <mxPoint x="320" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-26" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Клинт" vertex="1">
+          <mxGeometry height="60" width="30" x="540" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-28" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="30" x="590" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-32" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="30" x="630" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-35" edge="1" parent="1" source="KueKNtKw98mM5znS3BEL-18" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="320" as="sourcePoint" />
+            <mxPoint x="530" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-38" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="&amp;nbsp;$$$" vertex="1">
+          <mxGeometry height="80" width="120" x="530" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-39" edge="1" parent="1" source="KueKNtKw98mM5znS3BEL-38" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="320" as="sourcePoint" />
+            <mxPoint x="590" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-41" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="КОФЕ" vertex="1">
+          <mxGeometry height="80" width="120" x="330" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="KueKNtKw98mM5znS3BEL-42" edge="1" parent="1" source="KueKNtKw98mM5znS3BEL-6" style="curved=1;endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=110;entryDy=10;entryPerimeter=0;" target="KueKNtKw98mM5znS3BEL-41" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="410" />
+              <mxPoint x="560" y="320" />
+              <mxPoint x="510" y="270" />
+            </Array>
+            <mxPoint x="510" y="320" as="sourcePoint" />
+            <mxPoint x="560" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Coffee.ok</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="nav">
+            <div class="logo">Coffee.ok</div>
+            <ul class="nav-links">
+                <li><a href="index.html">ГЛАВНАЯ</a></li>
+                <li><a href="catalog.html" class="active">КАТАЛОГ</a></li>
+                <li><a href="#">О V60</a></li>
+                <li><a href="#">АКСЕССУАРЫ</a></li>
+                <li><a href="#">РЕЦЕПТЫ</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="#">🔍</a>
+                <a href="#">👤</a>
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="catalog-header">
+            <h1>Каталог товаров</h1>
+        </div>
+
+        <!-- Фильтры и поиск -->
+        <div class="filters">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Поиск товаров...">
+            </div>
+            
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">Все</button>
+                <button class="filter-btn" data-category="coffee">Кофе</button>
+                <button class="filter-btn" data-category="accessories">Аксессуары</button>
+            </div>
+        </div>
+
+        <!-- Сетка товаров -->
+        <div class="products-grid" id="catalog-products">
+            <!-- Товары подгружаются через JS -->
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

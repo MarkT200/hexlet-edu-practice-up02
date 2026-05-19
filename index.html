@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee.ok — Японский кофе и V60</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="nav">
+            <div class="logo">Coffee.ok</div>
+            <ul class="nav-links">
+    <li><a href="index.html">ГЛАВНАЯ</a></li>
+    <li><a href="catalog.html">КАТАЛОГ</a></li>
+    <li><a href="v60.html">О V60</a></li>
+    <li><a href="recipes.html">РЕЦЕПТЫ</a></li>
+</ul>
+            <div class="nav-icons">
+                <a href="#">🔍</a>
+                <a href="#">👤</a>
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (большое изображение) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>V60.<br>Кофе как ритуал<br>каждый день.</h1>
+            <p>Простой способ приготовить идеальную чашку кофе у себя дома.</p>
+            <a href="catalog.html" class="btn">Перейти в каталог →</a>
+        </div>
+    </section>
+
+    <!-- Иконки преимуществ -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-item">
+                <span class="icon">☕</span>
+                <h3>V60</h3>
+                <p>Раскройте полный потенциал кофе</p>
+            </div>
+            <div class="feature-item">
+                <span class="icon">🌾</span>
+                <h3>Отборный кофе</h3>
+                <p>Специалти зёрна свежей обжарки</p>
+            </div>
+            <div class="feature-item">
+                <span class="icon">🪔</span>
+                <h3>Аксессуары</h3>
+                <p>Качественные инструменты</p>
+            </div>
+            <div class="feature-item">
+                <span class="icon">📖</span>
+                <h3>Рецепты</h3>
+                <p>Советы и знания</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные товары -->
+    <section class="popular">
+        <div class="section-header">
+            <h2>Популярное</h2>
+            <a href="catalog.html" class="see-all">Смотреть все →</a>
+        </div>
+        <div class="products-grid" id="popular-products">
+            <!-- Товары будут подгружаться через JavaScript -->
+        </div>
+    </section>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
